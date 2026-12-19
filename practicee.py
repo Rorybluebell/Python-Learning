@@ -1,14 +1,18 @@
+#greeting-
 #char = input("gender: ")
 #if char == "male":
  #   print("Good morning sir")
 #else:
  #   print("Good morning ma'am")
+
+#odd or even no. -
 #a = int(input("Enter a number: "))
 #if a % 2 == 0:
  #   print("The number is even")
 #else:
  #   print("The number is odd")
 
+#voting qualification
 #name = input("Enter your name: ")
 #age = int(input("Enter your age: "))
 #if age >= 18:
@@ -16,12 +20,14 @@
 #else:
  #   print("You are not eligible to vote.")
 
+#leap year
 #year = int(input("Enter a year: "))
 #if (year % 4 == 0 and year % 100 != 0) or (year % 400 == 0):
  #   print(year, "is a leap year.")  
 #else:
  #   print(year, "is not a leap year.")
 
+#how's the whether
 #temp = int(input("Enter the temperature in Celcius:"))
 #if temp < 0:
  #   print("It's freezing cold!")
@@ -38,18 +44,20 @@
 #else:
  #   print("Invalid temperature input.")
 
-
+#loop
 #a = int(input("Enter a number: "))
 #statement = "hello world"
 #for i in range(a):
  #   print(statement)
 
+#n numbers 
 #print natural numbers upto n
 
 #n = int(input("Enter a number: "))
 #for i in range (1, n+1):
  #   print(i)
 
+#loop
 #reverse for loop . print n to 1
 #n = int(input("Enter a number: "))
 #for i in range(n, 0, -1):
