@@ -168,5 +168,5 @@
 
 #print (sum/len(l))
 
-#for i in l :
+
 
